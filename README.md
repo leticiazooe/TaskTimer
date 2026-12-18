@@ -2,6 +2,8 @@
 
 > Aplicação desktop em Python para registrar atividades, medir tempo de execução e gerar histórico e relatórios de produtividade.
 
+**Referência histórica de desenvolvimento: 24/08/2025.** O fonte de registro de atividades preservado no arquivo histórico tem essa data de modificação; a configuração de build é de 17/08/2025. A versão atual deste repositório é diferente e sua data exata de desenvolvimento não foi comprovada.
+
 ## Sobre o projeto
 
 O **TaskTimer** é uma ferramenta desktop desenvolvida com Tkinter para registrar o início e o fim de atividades profissionais. Cada registro pode receber uma categoria e observação, enquanto o tempo decorrido é calculado automaticamente e armazenado em uma planilha Excel local.
